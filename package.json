@@ -50,7 +50,7 @@
     "generic-pool": "^3.8.2",
     "geojson-bounds": "^1.0.2",
     "http-errors": "^2.0.0",
-    "http-proxy-middleware": "^2.0.1",
+    "http-proxy-middleware": "^2.0.12",
     "maplibre-gl": "^1.15.2",
     "maplibre-gl-inspect": "github:acalcutt/maplibre-gl-inspect",
     "memoizee": "^0.4.15",
