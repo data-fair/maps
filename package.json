@@ -60,7 +60,7 @@
     "ndjson-cli": "^0.3.1",
     "node-zip": "^1.1.1",
     "nodemon": "^2.0.13",
-    "nuxt": "^2.15.8",
+    "nuxt": "^2.18.1",
     "original-url": "^1.2.3",
     "prom-client": "^14.0.1",
     "semver": "^7.3.5",
